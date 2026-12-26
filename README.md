@@ -1,0 +1,143 @@
+# <img src="content/logo.png" alt="Kromacut logo" width="40" height="40" align="absmiddle"> Kromacut
+
+**Turn images into multicolor 3D prints.** Prepare artwork, plan filament layers, and export STL or 3MF models with a free, open-source app for your browser, Windows, macOS, and Linux.
+
+**[Open the app](https://kromacut.com/app)** | **[Download for desktop](https://github.com/vycdev/Kromacut/releases)** | [Documentation](https://kromacut.com/docs/overview) | [Website](https://kromacut.com/)
+
+[![Release](https://img.shields.io/github/v/release/vycdev/kromacut?cacheSeconds=3600)](https://github.com/vycdev/Kromacut/releases/latest) [![Downloads](https://img.shields.io/github/downloads/vycdev/Kromacut/total?label=downloads&cacheSeconds=3600)](https://github.com/vycdev/Kromacut/releases) [![Patreon](https://img.shields.io/badge/Patreon-Support-orange?logo=patreon&logoColor=white)](https://www.patreon.com/cw/vycdev) [![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/nU63sFMcnX) [![Reddit](https://img.shields.io/badge/Reddit-r%2Fkromacut-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/r/kromacut/) [![YouTube](https://img.shields.io/badge/YouTube-@vycdev-red?logo=youtube&logoColor=white)](https://www.youtube.com/@vycdev)
+
+## Examples
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/titan-finished.jpg"><img src="content/community/titan-finished.jpg" alt="Finished Titan layered print with golden yellow and orange wave reflections on a dark background" width="52%" /></a><br>
+      <strong>Titan</strong><br>
+      <sub>vycdev | <a href="https://www.jpl.nasa.gov/images/titan-jpl-travel-poster/">NASA/JPL artwork</a></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/hobbits-and-dragons-1.jpg"><img src="content/community/hobbits-and-dragons-1.jpg" alt="A colorful Hobbits and Dragons layered 3D print" width="100%" /></a><br>
+      <strong>Hobbits and Dragons</strong><br>
+      <sub><a href="https://www.reddit.com/r/kromacut/comments/1vum7om/hobbits_and_dragons/">u/ominaex25</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/batmanga-finished.jpg"><img src="content/community/batmanga-finished.jpg" alt="Finished Batmanga layered print with a yellow Japanese title, tan background, and black-and-gray Batman figure" width="51%" /></a><br>
+      <strong>Batmanga</strong><br>
+      <sub>vycdev | <a href="https://m.media-amazon.com/images/I/81rOZq5ZgqL._AC_UF1000,1000_QL80_.jpg">Jiro Kuwata / DC artwork</a></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/king-of-hearts.jpg"><img src="content/community/king-of-hearts.jpg" alt="A multicolor layered King of Hearts playing-card print" width="100%" /></a><br>
+      <strong>King of Hearts</strong><br>
+      <sub>vycdev</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/naruto-finished.jpg"><img src="content/community/naruto-finished.jpg" alt="Finished Naruto layered print with yellow hair, orange clothing, and a lavender-blue sky" width="48%" /></a><br>
+      <strong>Naruto</strong><br>
+      <sub>vycdev | <a href="https://in.pinterest.com/pin/169870217190172931/">Artwork source</a></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="content/community/hope-finished.jpg"><img src="content/community/hope-finished.jpg" alt="Finished layered Hope poster print showing orange and purple-blue color shifts" width="100%" /></a><br>
+      <strong>Hope poster</strong><br>
+      <sub>vycdev</sub>
+    </td>
+  </tr>
+</table>
+
+## Features
+
+- **Image editing.** Make non-destructive adjustments, crop and resize, reduce colors, and remove dithering. Retouch artwork with painting, text, and palette tools.
+- **Auto-paint.** Plan a filament stack from the colors you own. Hiding Distance measurements help predict how thin layers blend.
+- **Manual layers.** Choose the palette, arrange the print order, and set the height of each color.
+- **Calibration and profiles.** Measure your filaments, compare printed color samples, and save or share reusable profiles.
+- **3D preview.** Inspect each layer, compare simulated and physical colors, and explore shaded, transparent, or wireframe views.
+- **STL and 3MF export.** Export STL or color-aware 3MF models, with filament swap instructions for layered prints.
+- **Flat Paint.** Create uniform-thickness bookmarks, coasters, and other flat pieces, with 3MF export for multi-material printing.
+
+## Video guides
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://youtu.be/NnaTVuJ2Sps"><img src="content/tutorial-thumbnail.png" alt="Watch the Kromacut tutorial on YouTube" width="100%" /></a><br>
+      <strong><a href="https://youtu.be/NnaTVuJ2Sps">Image to 3D print tutorial</a></strong>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://youtu.be/nTcZJ2gG7zo"><img src="https://i.ytimg.com/vi/nTcZJ2gG7zo/maxresdefault.jpg" alt="Watch the original Kromacut introduction on YouTube" width="100%" /></a><br>
+      <strong><a href="https://youtu.be/nTcZJ2gG7zo">Project introduction</a></strong>
+    </td>
+  </tr>
+</table>
+
+## Documentation
+
+The [user guide](https://kromacut.com/docs/overview) covers the full app and is also available in the app's documentation panel.
+
+[Quick start](https://kromacut.com/docs/quick-start) | [Auto-paint](https://kromacut.com/docs/auto-paint) | [Filament calibration](https://kromacut.com/docs/calibration-workflows) | [Exporting and printing](https://kromacut.com/docs/generating-exporting-output) | [Troubleshooting](https://kromacut.com/docs/troubleshooting)
+
+## Desktop app
+
+Download the latest version from [GitHub Releases](https://github.com/vycdev/Kromacut/releases/latest).
+
+| Platform | Package |
+| --- | --- |
+| Windows | `*-setup.exe` |
+| macOS Apple Silicon | `*_aarch64.dmg` |
+| macOS Intel | `*_x86_64.dmg` |
+| Linux | `*.AppImage` or `*.deb` |
+
+Windows also has an `*_offline-setup.exe` package with the WebView2 installer included. For platform requirements and installation help, see the [desktop documentation](docs/TAURI.md#distribution-notes).
+
+## Development
+
+Built with React, TypeScript, Vite, and Three.js. Desktop builds use Tauri.
+
+Use **Node.js 22.18+** and npm:
+
+```bash
+npm ci
+npm run dev
+```
+
+Run the checks and create a production build:
+
+```bash
+npm run lint
+npm run test:docs
+npm test
+npm run build
+```
+
+<details>
+<summary>Desktop development</summary>
+
+Install Rust and the [Tauri platform prerequisites](https://tauri.app/start/prerequisites/), then run:
+
+```bash
+npm run tauri:dev
+npm run tauri:build
+```
+
+Build artifacts are written to `src-tauri/target/release/bundle/`. See [TAURI.md](docs/TAURI.md) for build, packaging, and release details.
+
+</details>
+
+## Contributing
+
+Bug reports, feature suggestions, and pull requests are welcome. Use [GitHub Issues](https://github.com/vycdev/Kromacut/issues), and discuss larger changes before starting work.
+
+Read [AGENTS.md](AGENTS.md) for repository guidance and testing expectations. The [Changelog](CHANGELOG.md) tracks releases and upcoming changes.
+
+<details open>
+<summary>Star history</summary>
+
+[![Star History Chart](https://api.star-history.com/svg?repos=vycdev/kromacut&type=date&legend=top-left)](https://www.star-history.com/#vycdev/kromacut&type=date&legend=top-left)
+
+</details>
+
+## License
+
+[GNU Affero General Public License v3.0 only](LICENSE) (`AGPL-3.0-only`). Copyright (C) 2025 vycdev.

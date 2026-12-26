@@ -1,0 +1,10 @@
+﻿import { chromium } from '@playwright/test';
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+await page.goto('http://localhost:5173/docs/overview', { waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(3000);
+const body = await page.locator('body').innerText();
+console.log('doc page Korean:', JSON.stringify({ 개요: body.includes('개요'), 주요워크플로: body.includes('주요 워크플로'), 두가지칠하기: body.includes('두 가지 칠하기 방식'), 워크스페이스레이아웃: body.includes('워크스페이스 레이아웃') }));
+await page.screenshot({ path: 'D:/AI2/휴우/docs-ko.png' });
+await browser.close();
+console.log('DONE');
